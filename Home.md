@@ -1,1 +1,2 @@
-Welcome to the cashka wiki!
+- [CHANGELOG](https://github.com/hharek/cashka/wiki/CHANGELOG)
+- [ROADMAP](https://github.com/hharek/cashka/wiki/ROADMAP)
