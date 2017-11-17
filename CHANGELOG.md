@@ -1,3 +1,8 @@
+# Версия 0.65a
+- cashka обычный tcp-echo сервер, cashka-cli telnet-клиент
+- cashka-cli. Реагирует на данные поступающие с клавиатуры, так и с сокета
+- cashka-cli. Поддержка IPv4, IPv6, UNIX-socket
+
 # Версия 0.64a
 - cmake заменён на make
 - Удалены неиспользуемые «#include»
