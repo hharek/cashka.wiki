@@ -39,3 +39,7 @@
 - CLI. Научить получать команды из потока STDIN
 
 - Для создания и парсинга запроса, создать мини-функции типа make_id, make_key, parse_id, parse_key
+
+- Добавить константы key_max_length, value_max_length, packet_max_size
+
+- Перенести сервер на Си
